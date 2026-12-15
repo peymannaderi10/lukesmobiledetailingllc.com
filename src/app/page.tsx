@@ -114,7 +114,7 @@ export default function Home() {
       description: "Full interior and exterior detail with steam cleaning, leather conditioning, foam cannon wash, and silica sealant.",
       provider: { "@type": "LocalBusiness", name: "Luke's Mobile Detailing" },
       areaServed: { "@type": "City", name: "Yuba City" },
-      offers: { "@type": "Offer", price: "255", priceCurrency: "USD" },
+      offers: { "@type": "Offer", price: "275", priceCurrency: "USD" },
     },
     {
       "@type": "Service",
@@ -122,7 +122,7 @@ export default function Home() {
       description: "Premium detail including clay bar treatment, 1-step paint correction, 6-month ceramic sealant, and engine bay detail.",
       provider: { "@type": "LocalBusiness", name: "Luke's Mobile Detailing" },
       areaServed: { "@type": "City", name: "Yuba City" },
-      offers: { "@type": "Offer", price: "495", priceCurrency: "USD" },
+      offers: { "@type": "Offer", price: "515", priceCurrency: "USD" },
     },
     {
       "@type": "Service",
@@ -130,7 +130,7 @@ export default function Home() {
       description: "Essential maintenance including interior vacuum, surface wipe down, hand wash, and tire dressing.",
       provider: { "@type": "LocalBusiness", name: "Luke's Mobile Detailing" },
       areaServed: { "@type": "City", name: "Yuba City" },
-      offers: { "@type": "Offer", price: "185", priceCurrency: "USD" },
+      offers: { "@type": "Offer", price: "205", priceCurrency: "USD" },
     },
   ];
 
